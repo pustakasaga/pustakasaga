@@ -4,11 +4,12 @@ title: "KEMOPREVENSI KANKER & AGEN ADAPTOGENIK: Konsep, Konstruksi, dan
   Implementasi Menuju Paradigma Cosmic Oncology"
 date: 2026-11-20T03:37:02.537Z
 ---
-![](/images/uploads/isbn-kemoprevensi-kanker-agen-adaptogenik.jpg)
+![](/images/uploads/cover_kemoprevensi_kanker_back_cover_600dpi_page-0001-1-.jpg)
 
 **P﻿enulis:** Prof. Dr. Edy Meiyanto, M.Si., Apt.,
 Dr. Dhania Novitasari, Apt.
 
-**H﻿arga:** Rp. 70.000\
+**H﻿arga:** Rp. 200.000 \
+full color\
 \
-Buku ini membahas konsep kemoprevensi kanker dan pemanfaatan agen adaptogenik sebagai pendekatan inovatif dalam upaya pencegahan kanker. Pembahasan mencakup landasan ilmiah, mekanisme biologis, serta peran berbagai senyawa alami dan agen adaptogenik dalam membantu tubuh menghadapi stres biologis, menjaga keseimbangan fungsi sel, dan mendukung sistem pertahanan tubuh. Melalui perspektif multidisipliner, buku ini menguraikan hubungan antara proses karsinogenesis, respons adaptasi seluler, regulasi metabolisme, dan berbagai mekanisme yang berperan dalam menjaga kesehatan tubuh.Lebih dari sekadar membahas teori, buku ini mengembangkan konstruksi pemikiran dan implementasi kemoprevensi kanker menuju paradigma Cosmic Oncology, sebuah pendekatan yang memandang kesehatan dan proses biologis manusia dalam keterkaitan yang lebih luas dengan lingkungan serta sistem kehidupan. Uraian dalam buku ini diharapkan dapat memperkaya wawasan akademisi, peneliti, praktisi kesehatan, dan mahasiswa dalam memahami perkembangan pendekatan preventif terhadap kanker. Dengan mengintegrasikan konsep, inovasi, dan perspektif lintas disiplin, buku ini menawarkan ruang pemikiran baru bagi pengembangan ilmu onkologi yang lebih komprehensif dan berorientasi pada pencegahan.
+Buku "Kemoprevensi Kanker & Agen Adaptogenik: Konsep, Konstruksi, dan Implementasi Menuju Paradigma Cosmic Oncology" mengulas evolusi pemahaman kanker dari pendekatan molekuler-genetik menuju perspektif biologis multilevel yang mengintegrasikan genom, epigenom, metabolisme, mikroenvironment, sistem imun, jaringan, dan organisme. Berangkat dari perspektif tersebut, buku ini mengembangkan paradigma Cosmic Oncology yang memandang kanker sebagai fenomena biologis kompleks dalam sistem kehidupan yang saling terhubung. Kemoprevensi diposisikan sebagai strategi untuk mencegah karsinogenesis sekaligus mempertahankan dan memulihkan homeostasis biologis, sedangkan agen adaptogenik berperan dalam memodulasi kapasitas adaptasi organisme terhadap berbagai tekanan biologis. Pembahasan mencakup landasan konsep, konstruksi mekanisme, perkembangan riset, serta implementasi di berbagai negara. Lebih lanjut, integrasi keduanya dengan terapi kanker konvensional dikembangkan melalui pendekatan adjunctive therapy, menuju konstruksi Cosmic Therapeutic System yang tidak hanya menargetkan kanker, tetapi juga mengendalikan adaptasinya, memperkuat ketahanan organisme, dan memelihara keseimbangan sistem biologis secara menyeluruh.
