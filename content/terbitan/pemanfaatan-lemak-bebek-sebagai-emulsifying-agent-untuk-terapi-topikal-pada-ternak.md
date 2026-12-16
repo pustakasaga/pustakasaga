@@ -6,8 +6,8 @@ date: 2026-12-16T00:55:14.747Z
 ---
 ![](/images/uploads/isbn-pemanfaatan-lemak-bebek-sebagai-emulsifying-agent-untuk-terapi-topikal-pada-ternak.jpg)
 
-**P﻿enulis:** Prof. Dr. Mochamad Lazuardi, Drh., M.Si. |   Prof. Dr. Iwan Sahrial Hamid, Drh., M.Si. | 
-Prof. Dr. Rochmah Kurnijasanti, Drh., M.Si. | Prof. Dr. Bambang Sektiari L., Drh., DEA. | 
+**P﻿enulis:** Prof. Dr. Mochamad Lazuardi, Drh., M.Si. |   Prof. Dr. Iwan Sahrial Hamid, Drh., M. Si. | 
+Prof. Dr. Rochmah Kurnijasanti, Drh., M.Si. | Prof. Dr. Bambang Sektiari Lukiswanto, Drh., DEA. | 
 Prof. Dr. Wiwik Misaco Yuniarti, Drh., M.Kes. |  Dr. Boedi Setiawan, Drh., M.P.
 
 **H﻿arga:** Rp. 70.000\
