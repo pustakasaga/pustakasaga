@@ -4,7 +4,7 @@ title: "PERSPEKTIF TEORI BELAJAR DI PENDIDIKAN DASAR : KONSEP, IMPLEMENTASI, DAN
   TANTANGAN PEMBELAJARAN"
 date: 2026-12-21T04:51:03.756Z
 ---
-![](/images/uploads/isbn-perspektif-teori-belajar-dalam-pendidikan-dasar.jpg)
+![]()
 
 ![](/images/uploads/isbn-perspektif-teori-belajar-dalam-pendidikan-dasar.jpg)
 
