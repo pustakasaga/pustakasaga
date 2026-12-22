@@ -8,7 +8,7 @@ date: 2026-12-16T01:10:16.418Z
 **P﻿enulis:** Dr. Eka Pramyrtha Hestianah, drh., M.Kes., PAVet.(K). | Prof. Dr. Widjiati, drh., M.Si., PAVet.(K) | 
 Dr. Djoko Legowo, drh., M.Kes., APVet. | Bilqisthi Ari Putra, drh., S.H., M.Si., CMC. | 
 Prof. Dr. Hani Plumeriastuti, drh., M.Kes., APVet. | Dr. Yeni Dhamayanti, drh., M.Kes., PAVet.(K) | 
-Dr. Annise Proboningrat, drh., M.Si. | Dwi Rahmawati. M.Kes, Sp.Ort
+Dr. Annise Proboningrat, drh., M.Si. | drg. Dwi Rahmawati. M.Kes, Sp.Ort
 
 
 
